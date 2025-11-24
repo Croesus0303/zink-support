@@ -1,6 +1,6 @@
 # Zink Privacy Policy
 
-**Last Updated:** November 2024
+**Last Updated:** November 2025
 
 ## Introduction
 
